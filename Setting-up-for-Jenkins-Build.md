@@ -16,7 +16,9 @@ Update Jenkinsfile configurations to use your public repository
 
 1. Change the _GIT_REPOSITORY_ to your repository link
 
-   1. GIT_REPOSITORY = `'https://github.com/<public git username>/gateway-developer-skeleton-repo.git'`
+    ```groovy
+    GIT_REPOSITORY = 'https://github.com/<public git username>/gateway-developer-skeleton-repo.git'
+    ```
 
 1. Commit your changes to your public git
 
@@ -30,10 +32,14 @@ Update Jenkinsfile configurations to use your private repository
 
 1. Change the GIT_REPOSITORY to your forked repository link
 
-   1. GIT_REPOSITORY = `'git@github.com:<public git username>/gateway-developer-skeleton-repo.git'`
+    ```groovy
+    GIT_REPOSITORY = 'git@github.com:<public git username>/gateway-developer-skeleton-repo.git'
+    ```
 
 1. In stage _Pull from Git_, change the git command to pull with the credential ID (from previous step), where _JenkinsKey_ is the Jenkins pod's private key
-   1. `git credentialsId: 'JenkinsKey', url: "${env.GIT_REPOSITORY}"`
+    ```groovy
+    git credentialsId: 'JenkinsKey', url: "${env.GIT_REPOSITORY}"
+    ```
 
 1. Commit your changes to your private repository
 
