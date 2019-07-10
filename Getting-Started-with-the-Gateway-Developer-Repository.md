@@ -97,10 +97,12 @@ Follow the steps below to configure the single module repository:
     `--force-recreate` is not required, but it's useful due to Docker caching the virtual filesystem it creates. When rebuilding the `gw7` package and restarting, sometimes the packages are not updated.
 
 1.  Verify the Docker Gateway
+If you are using our [test gateway](https://github.com/CAAPIM/demo-gateway) then following these steps to verify if it is up or not
 
     1. Connect the Policy Manager using your Gateway credentials. The default values are `admin : password` and the IP is _\<gateway-ip>_:8080. Verify if the policies and services are created.
     
     1. Verify the service http://_\<gateway ip>_:8080/background is working in a browser. This is a sample service displaying a background colour. In this case, it will be blue.
+
 
 <br/>
 
