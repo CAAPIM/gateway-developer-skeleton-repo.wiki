@@ -98,7 +98,7 @@ Follow the steps below to configure the single module repository:
 
 -------------------------------------------------------------------------------------------
 
-### Following steps are specific to preconfigured policies in our Test Gateway. Follow these steps if you are using our (test Gateway) [https://github.com/CAAPIM/demo-gateway]. 
+### Following steps are specific to preconfigured policies in our Test Gateway. Follow these steps if you are using our (test Gateway)[https://github.com/CAAPIM/demo-gateway]. 
 
 #### Verify the Docker Gateway
 If you are using our [test gateway](https://github.com/CAAPIM/demo-gateway) then following these steps to verify if it is up or not
