@@ -96,6 +96,8 @@ Follow the steps below to configure the single module repository:
     Note:
     `--force-recreate` is not required, but it's useful due to Docker caching the virtual filesystem it creates. When rebuilding the `gw7` package and restarting, sometimes the packages are not updated.
 
+Follow these Steps if you are using our (test Gateway) [https://github.com/CAAPIM/demo-gateway] as these steps describe Test Gateway policies. 
+
 1.  Verify the Docker Gateway
 If you are using our [test gateway](https://github.com/CAAPIM/demo-gateway) then following these steps to verify if it is up or not
 
