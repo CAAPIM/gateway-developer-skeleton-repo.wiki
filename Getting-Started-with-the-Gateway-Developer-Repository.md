@@ -96,9 +96,11 @@ Follow the steps below to configure the single module repository:
     Note:
     `--force-recreate` is not required, but it's useful due to Docker caching the virtual filesystem it creates. When rebuilding the `gw7` package and restarting, sometimes the packages are not updated.
 
-## Following steps are specific to our Test Gateway policies. Follow these steps if you are using our (test Gateway) [https://github.com/CAAPIM/demo-gateway] as these steps describe Test Gateway policies. 
+-------------------------------------------------------------------------------------------
 
-1.  Verify the Docker Gateway
+### Following steps are specific to our Test Gateway policies. Follow these steps if you are using our (test Gateway) [https://github.com/CAAPIM/demo-gateway] as these steps describe Test Gateway policies. 
+
+#### Verify the Docker Gateway
 If you are using our [test gateway](https://github.com/CAAPIM/demo-gateway) then following these steps to verify if it is up or not
 
     1. Connect the Policy Manager using your Gateway credentials. The default values are `admin : password` and the IP is _\<gateway-ip>_:8080. Verify if the policies and services are created.
@@ -108,7 +110,7 @@ If you are using our [test gateway](https://github.com/CAAPIM/demo-gateway) then
 
 <br/>
 
-### (D) Exporting, Building, Booting (Example End-to-end Workflow)
+#### Modify BackgroundService policy and export and test
 
 1. Modify the policy in Policy Manager. In `TestFolder1/BackgroundService`, edit `Return Template Response to Requestor` from the colour blue to red.
 
