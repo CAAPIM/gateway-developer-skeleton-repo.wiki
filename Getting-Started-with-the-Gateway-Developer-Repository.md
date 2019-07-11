@@ -53,9 +53,7 @@ Follow the steps below to configure the single module repository:
 
 ### (B) Exporting
 
-1. Ensure your working directory is `root directory/`
-
-1. Execute the following command to export your Gateway configurations:
+Execute the following command `root directory/` to export your Gateway configurations:
 
     ```console
     $ ./gradlew export
@@ -65,9 +63,7 @@ Follow the steps below to configure the single module repository:
 
 ### (C) Building and Booting
 
-1. Ensure your working directory is `root directory/`
-
-1. Execute the following command to use the developer plugin to clean then build a gw7 package:
+Execute the following command in `root directory/` to clean and then build a gw7 package:
 
     ```console
     $ ./gradlew clean build
@@ -84,7 +80,7 @@ Follow the steps below to configure the single module repository:
         ```yaml
         volumes:
         - /opt/SecureSpan/Gateway/node/default/etc/bootstrap/services/restman
-        - ./build/gateway/_\<project name>_-1.0.0.gw7:/opt/docker/rc.d/deployment.gw7
+        - ./build/gateway/<project name>-1.0.0.gw7:/opt/docker/rc.d/deployment.gw7
         ```
 
     3. Execute the following command to deploy your Gateway container:
@@ -94,7 +90,7 @@ Follow the steps below to configure the single module repository:
         ```
 
     Note:
-    `--force-recreate` is not required, but it's useful due to Docker caching the virtual filesystem it creates. When rebuilding the `gw7` package and restarting, sometimes the packages are not updated.
+    `--force-recreate` is not required, but it's useful due to Docker caching the virtual file system it creates. When rebuilding the `gw7` package and restarting, sometimes the packages are not updated.
 
 -------------------------------------------------------------------------------------------
 
@@ -103,13 +99,13 @@ Follow the steps below to configure the single module repository:
 #### Verify the Docker Gateway
 If you are using our [test gateway](https://github.com/CAAPIM/demo-gateway) then following these steps to verify if it is up or not
 
-    1. Connect the Policy Manager using your Gateway credentials. The default values are `admin : password` and the IP is _\<gateway-ip>_:8080. Verify if the policies and services are created.
+1. Login Policy Manager using your default credentials `admin : password` and IP _\<gateway-ip>_:8443. Verify if the policies and services are created.
     
-    1. Verify the service http://_\<gateway ip>_:8080/background is working in a browser. This is a sample service displaying a background colour. In this case, it will be blue.
+1. Verify the service http://_\<gateway ip>_:8080/background is working in a browser. This is a sample service displaying a background color. In this case, it will be blue.
 
 #### Modify BackgroundService policy and export and test
 
-1. Modify the policy in Policy Manager. In `TestFolder1/BackgroundService`, edit `Return Template Response to Requestor` from the colour blue to red.
+1. Modify the policy in Policy Manager. In `TestFolder1/BackgroundService`, edit `Return Template Response to Requestor` from the color blue to red.
 
     ```CSS
     body {
