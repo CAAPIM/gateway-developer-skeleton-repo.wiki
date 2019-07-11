@@ -74,7 +74,7 @@ $ ./gradlew clean build
 
     1. Copy an existing Gateway license as _license.xml_ inside `root directory/docker/`
 
-    2. Open docker-compose.yml file. Replace _\<project name>_ with the project name chosen in step A-3
+    2. Open docker-compose.yml file. Replace _\<project name>_ with the project name chosen in step A
 
         ```yaml
         volumes:
@@ -98,7 +98,7 @@ $ ./gradlew clean build
 #### Verify the Docker Gateway
 If you are using our [test gateway](https://github.com/CAAPIM/demo-gateway) then following these steps to verify if it is up or not
 
-1. Login Policy Manager using your default credentials `admin : password` and IP _\<gateway-ip>_:8443. Verify if the policies and services are created.
+1. Login Policy Manager using default credentials `admin : password` and IP _\<gateway-ip>_:8443. Verify if the policies and services are created.
     
 1. Verify the service http://_\<gateway ip>_:8080/background is working in a browser. This is a sample service displaying a background color. In this case, it will be blue.
 
