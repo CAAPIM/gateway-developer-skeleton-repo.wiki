@@ -53,11 +53,10 @@ Follow the steps below to configure the single module repository:
 
 ### (B) Exporting
 
-Execute the following command `root directory/` to export your Gateway configurations:
-
-    ```console
-    $ ./gradlew export
-    ```
+Execute the following command in `root directory/` to export your Gateway configurations:
+```console
+$ ./gradlew export
+```
 
 <br/>
 
@@ -65,9 +64,9 @@ Execute the following command `root directory/` to export your Gateway configura
 
 Execute the following command in `root directory/` to clean and then build a gw7 package:
 
-    ```console
-    $ ./gradlew clean build
-    ```
+```console
+$ ./gradlew clean build
+```
 
 **Docker**
 
