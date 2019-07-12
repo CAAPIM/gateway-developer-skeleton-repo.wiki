@@ -11,13 +11,13 @@ Follow the steps below to configure the single module repository:
 
 ### (A) Preparing a repository for exporting policies
 
-1. Open _settings.gradle_ in `root directory/` and change the property `rootProject.name` to the project name of your choice.
+1. Name your project by setting `rootProject.name` in _settings.gradle_ file in `root directory/`.
 
     ```groovy
     rootProject.name = '<project name>'
     ```
 
-1.  Open and configure _build.gradle_ based on if you are using Windows or Linux & Mac. Change `<project-folder>` to the folder you want to export.
+1.  Configure gateway URL and folder to export in _build.gradle_.
 
     1. Windows
 
