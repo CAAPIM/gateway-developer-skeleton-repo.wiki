@@ -38,9 +38,9 @@ Follow the steps below to configure the single module repository:
 
 Execute the following command in `root repository/` to export your Gateway configurations:
 
-    ```console
-    $ ./gradlew export
-    ```
+```console
+$ ./gradlew export
+```
 
 <br/>
 
