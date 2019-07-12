@@ -1,3 +1,5 @@
+_Note:_Applies to both - gateway-developer-skeleton-repo  and [ephemeral-gateway-skeleton-repo]
+(https://github.com/CAAPIM/ephemeral-gateway-skeleton-repo)
 ### Table of Contents
 
 * [Preparing a repository for exporting policies](#a-preparing-a-repository-for-exporting-policies)
