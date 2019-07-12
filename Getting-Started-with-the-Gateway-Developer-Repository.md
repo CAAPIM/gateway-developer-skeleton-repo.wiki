@@ -19,6 +19,7 @@ Follow the steps below to configure the single module repository:
 
 1.  Configure gateway URL and folder to export in _build.gradle_.
 
+    In our case, we will be using our existing Gateway container from `demo-gateway`.
     ```groovy
     GatewayConnection {
         url = 'https://localhost:18443/restman'
