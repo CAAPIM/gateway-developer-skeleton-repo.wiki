@@ -19,36 +19,16 @@ Follow the steps below to configure the single module repository:
 
 1.  Configure gateway URL and folder to export in _build.gradle_.
 
-    1. Windows
+    ```groovy
+    GatewayConnection {
+        url = 'https://localhost:8443/restman'
+    }
 
-        ```groovy
-        GatewayConnection {
-            url = 'https://<gateway ip>:18443/restman'
-        }
-
-        GatewayExportConfig {
-            folderPath = '/<project-folder>'
-        }
-        ```
-
-        In our case, we will be using our existing Gateway container's IP from `demo-gateway` to replace _\<gateway ip>_. If you are using a Windows machine, you have to use your docker machine IP and can retrieve it using the following command:
-
-        ```console
-        $ docker-machine ip
-        ```
-
-    1. Linux & Mac
-
-        ```groovy
-        GatewayConnection {
-            url = 'https://localhost:18443/restman'
-        }
-
-        GatewayExportConfig {
-            folderPath = '/<project-folder>'
-        }
-        ```
-
+    GatewayExportConfig {
+        folderPath = '/<project-folder>'
+    }
+    ```
+    If using Windows use docker machine IP instead of localhost
 <br/>
 
 ### (B) Exporting
