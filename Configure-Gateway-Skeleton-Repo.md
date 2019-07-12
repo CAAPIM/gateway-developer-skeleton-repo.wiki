@@ -5,7 +5,6 @@ _Note:_Applies to both - gateway-developer-skeleton-repo  and [ephemeral-gateway
 * [Preparing a repository for exporting policies](#a-preparing-a-repository-for-exporting-policies)
 * [Exporting](#b-exporting)
 * [Building and Booting](#c-building-and-booting)
-* [Exporting, Building, Booting (Example End-to-end Workflow)](#d-exporting-building-booting-example-end-to-end-workflow)
 
 <br/>
 
