@@ -74,12 +74,7 @@ $ ./gradlew clean build
     Note:
     `--force-recreate` is not required, but it's useful due to Docker caching the virtual file system it creates. When rebuilding the `gw7` package and restarting, sometimes the packages are not updated.
 
--------------------------------------------------------------------------------------------
-
-### Following steps are specific to preconfigured policies in our Test Gateway. Follow these steps if you are using our [test/demo Gateway](https://github.com/CAAPIM/demo-gateway).
-
 #### Verify the Docker Gateway
-If you are using our [test gateway](https://github.com/CAAPIM/demo-gateway) then following these steps to verify if it is up or not
 
 1. Login Policy Manager using default credentials `admin : password` and IP _\<gateway-ip>_:8443. Verify if the policies and services are created.
     
