@@ -21,7 +21,7 @@ Follow the steps below to configure the single module repository:
 
     ```groovy
     GatewayConnection {
-        url = 'https://localhost:8443/restman'
+        url = 'https://localhost:18443/restman'
     }
 
     GatewayExportConfig {
