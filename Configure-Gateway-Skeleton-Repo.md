@@ -12,7 +12,7 @@ Follow the steps below to configure the single module repository:
 
 ### (A) Preparing a repository for exporting policies
 
-1. Name your project by setting `rootProject.name` in _settings.gradle_ file in `root directory/`.
+1. Name your project by setting `rootProject.name` in _settings.gradle_ file in `root directory of repository`.
 
     ```groovy
     rootProject.name = '<project name>'
@@ -35,7 +35,7 @@ Follow the steps below to configure the single module repository:
 
 ### (B) Exporting
 
-Execute the following command in `root repository/` to export your Gateway configurations:
+Execute the following command in `root directory of repository` to export your Gateway configurations:
 
 ```console
 $ ./gradlew export
@@ -45,7 +45,7 @@ $ ./gradlew export
 
 ### (C) Building and Booting
 
-Execute the following command in `root repository/` to clean and then build a gw7 package:
+Execute the following command in `root directory of repository` to clean and then build a gw7 package:
 
 ```console
 $ ./gradlew clean build
